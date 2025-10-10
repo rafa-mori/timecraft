@@ -193,3 +193,4 @@ docs/jobs/*.md
 log/**/*
 timecraft_ai/models/
 .codex
+.venv-hooks
